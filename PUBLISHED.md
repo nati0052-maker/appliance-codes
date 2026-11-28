@@ -34,3 +34,5 @@
 | 30 | 2026-11-26 | Bosch Dishwasher E09 | /bosch/dishwasher/e09/ |
 | 31 | 2026-11-27 | Bosch Dishwasher E22 | /bosch/dishwasher/e22/ |
 | 32 | 2026-11-27 | Samsung Washer Sd | /samsung/washer/sd/ |
+| 33 | 2026-11-28 | Samsung Washer LE / LC | /samsung/washer/le/ |
+| 34 | 2026-11-28 | LG Washer FE | /lg/washer/fe/ |
