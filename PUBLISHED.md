@@ -36,3 +36,5 @@
 | 32 | 2026-11-27 | Samsung Washer Sd | /samsung/washer/sd/ |
 | 33 | 2026-11-28 | Samsung Washer LE / LC | /samsung/washer/le/ |
 | 34 | 2026-11-28 | LG Washer FE | /lg/washer/fe/ |
+| 35 | 2026-11-29 | LG Washer PE | /lg/washer/pe/ |
+| 36 | 2026-11-29 | Whirlpool Washer F5 E3 | /whirlpool/washer/f5-e3/ |
