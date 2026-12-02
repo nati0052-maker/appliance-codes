@@ -42,3 +42,5 @@
 | 38 | 2026-11-30 | Samsung Dryer tE | /samsung/dryer/te/ |
 | 39 | 2026-12-01 | LG Dryer tE1 | /lg/dryer/te1/ |
 | 40 | 2026-12-01 | Samsung Refrigerator OF OF | /samsung/refrigerator/of-of/ |
+| 41 | 2026-12-02 | Frigidaire Dishwasher i40 | /frigidaire/dishwasher/i40/ |
+| 42 | 2026-12-02 | LG Dishwasher AE / FE | /lg/dishwasher/ae/ |
