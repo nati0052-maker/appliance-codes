@@ -44,3 +44,5 @@
 | 40 | 2026-12-01 | Samsung Refrigerator OF OF | /samsung/refrigerator/of-of/ |
 | 41 | 2026-12-02 | Frigidaire Dishwasher i40 | /frigidaire/dishwasher/i40/ |
 | 42 | 2026-12-02 | LG Dishwasher AE / FE | /lg/dishwasher/ae/ |
+| 43 | 2026-12-03 | LG Dishwasher HE | /lg/dishwasher/he/ |
+| 44 | 2026-12-03 | LG Dishwasher bE | /lg/dishwasher/be/ |
