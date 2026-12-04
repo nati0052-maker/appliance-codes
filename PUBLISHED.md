@@ -46,3 +46,5 @@
 | 42 | 2026-12-02 | LG Dishwasher AE / FE | /lg/dishwasher/ae/ |
 | 43 | 2026-12-03 | LG Dishwasher HE | /lg/dishwasher/he/ |
 | 44 | 2026-12-03 | LG Dishwasher bE | /lg/dishwasher/be/ |
+| 45 | 2026-12-04 | Samsung Dishwasher HE | /samsung/dishwasher/he/ |
+| 46 | 2026-12-04 | Samsung Washer 3C / 3E | /samsung/washer/3c/ |
