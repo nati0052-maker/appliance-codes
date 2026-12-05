@@ -48,3 +48,5 @@
 | 44 | 2026-12-03 | LG Dishwasher bE | /lg/dishwasher/be/ |
 | 45 | 2026-12-04 | Samsung Dishwasher HE | /samsung/dishwasher/he/ |
 | 46 | 2026-12-04 | Samsung Washer 3C / 3E | /samsung/washer/3c/ |
+| 47 | 2026-12-05 | Whirlpool Washer F7 E1 | /whirlpool/washer/f7-e1/ |
+| 48 | 2026-12-05 | Whirlpool Dryer AF / F4 E3 | /whirlpool/dryer/af/ |
