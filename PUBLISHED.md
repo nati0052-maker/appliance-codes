@@ -50,3 +50,5 @@
 | 46 | 2026-12-04 | Samsung Washer 3C / 3E | /samsung/washer/3c/ |
 | 47 | 2026-12-05 | Whirlpool Washer F7 E1 | /whirlpool/washer/f7-e1/ |
 | 48 | 2026-12-05 | Whirlpool Dryer AF / F4 E3 | /whirlpool/dryer/af/ |
+| 49 | 2026-12-06 | LG Dryer PS | /lg/dryer/ps/ |
+| 50 | 2026-12-06 | LG Washer tE | /lg/washer/te/ |
