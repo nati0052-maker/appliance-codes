@@ -54,3 +54,5 @@
 | 50 | 2026-12-06 | LG Washer tE | /lg/washer/te/ |
 | 51 | 2026-12-07 | Samsung Dryer d0 / do / dC / dE | /samsung/dryer/d0/ |
 | 52 | 2026-12-07 | Samsung Washer HE / HC | /samsung/washer/he/ |
+| 53 | 2026-12-08 | Whirlpool Washer F3 E1 | /whirlpool/washer/f3-e1/ |
+| 54 | 2026-12-08 | Whirlpool Washer F6 E2 | /whirlpool/washer/f6-e2/ |
