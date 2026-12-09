@@ -56,3 +56,5 @@
 | 52 | 2026-12-07 | Samsung Washer HE / HC | /samsung/washer/he/ |
 | 53 | 2026-12-08 | Whirlpool Washer F3 E1 | /whirlpool/washer/f3-e1/ |
 | 54 | 2026-12-08 | Whirlpool Washer F6 E2 | /whirlpool/washer/f6-e2/ |
+| 55 | 2026-12-09 | Bosch Dishwasher E21 | /bosch/dishwasher/e21/ |
+| 56 | 2026-12-09 | Bosch Dishwasher E14 / E3000 | /bosch/dishwasher/e14/ |
