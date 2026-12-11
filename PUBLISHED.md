@@ -60,3 +60,5 @@
 | 56 | 2026-12-09 | Bosch Dishwasher E14 / E3000 | /bosch/dishwasher/e14/ |
 | 57 | 2026-12-10 | LG Washer CL | /lg/washer/cl/ |
 | 58 | 2026-12-10 | LG Dishwasher tE | /lg/dishwasher/te/ |
+| 59 | 2026-12-11 | Whirlpool Washer F5 E1 | /whirlpool/washer/f5-e1/ |
+| 60 | 2026-12-11 | Bosch Dishwasher E17 / E16 | /bosch/dishwasher/e17/ |
