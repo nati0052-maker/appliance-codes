@@ -62,3 +62,5 @@
 | 58 | 2026-12-10 | LG Dishwasher tE | /lg/dishwasher/te/ |
 | 59 | 2026-12-11 | Whirlpool Washer F5 E1 | /whirlpool/washer/f5-e1/ |
 | 60 | 2026-12-11 | Bosch Dishwasher E17 / E16 | /bosch/dishwasher/e17/ |
+| 61 | 2026-12-12 | LG Refrigerator Er IF / F1 | /lg/refrigerator/er-if/ |
+| 62 | 2026-12-12 | Samsung Refrigerator 22E / 22C | /samsung/refrigerator/22e/ |
