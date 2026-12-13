@@ -64,3 +64,5 @@
 | 60 | 2026-12-11 | Bosch Dishwasher E17 / E16 | /bosch/dishwasher/e17/ |
 | 61 | 2026-12-12 | LG Refrigerator Er IF / F1 | /lg/refrigerator/er-if/ |
 | 62 | 2026-12-12 | Samsung Refrigerator 22E / 22C | /samsung/refrigerator/22e/ |
+| 63 | 2026-12-13 | Samsung Dryer 9C1 / 9E1 | /samsung/dryer/9c1/ |
+| 64 | 2026-12-13 | LG Washer PF | /lg/washer/pf/ |
