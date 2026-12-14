@@ -66,3 +66,5 @@
 | 62 | 2026-12-12 | Samsung Refrigerator 22E / 22C | /samsung/refrigerator/22e/ |
 | 63 | 2026-12-13 | Samsung Dryer 9C1 / 9E1 | /samsung/dryer/9c1/ |
 | 64 | 2026-12-13 | LG Washer PF | /lg/washer/pf/ |
+| 65 | 2026-12-14 | Samsung Washer 1C / 1E | /samsung/washer/1c/ |
+| 66 | 2026-12-14 | LG Washer CE | /lg/washer/ce/ |
