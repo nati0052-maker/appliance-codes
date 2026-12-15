@@ -68,3 +68,5 @@
 | 64 | 2026-12-13 | LG Washer PF | /lg/washer/pf/ |
 | 65 | 2026-12-14 | Samsung Washer 1C / 1E | /samsung/washer/1c/ |
 | 66 | 2026-12-14 | LG Washer CE | /lg/washer/ce/ |
+| 67 | 2026-12-15 | LG Washer Sud | /lg/washer/sud/ |
+| 68 | 2026-12-15 | Whirlpool Washer F6 E1 | /whirlpool/washer/f6-e1/ |
