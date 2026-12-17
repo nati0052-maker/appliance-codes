@@ -70,3 +70,5 @@
 | 66 | 2026-12-14 | LG Washer CE | /lg/washer/ce/ |
 | 67 | 2026-12-15 | LG Washer Sud | /lg/washer/sud/ |
 | 68 | 2026-12-15 | Whirlpool Washer F6 E1 | /whirlpool/washer/f6-e1/ |
+| 69 | 2026-12-17 | Whirlpool Dryer F3 E1 | /whirlpool/dryer/f3-e1/ |
+| 70 | 2026-12-17 | Bosch Washer E18 / F18 | /bosch/washer/e18/ |
