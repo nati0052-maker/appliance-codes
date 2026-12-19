@@ -74,3 +74,5 @@
 | 70 | 2026-12-17 | Bosch Washer E18 / F18 | /bosch/washer/e18/ |
 | 71 | 2026-12-18 | LG Refrigerator Er FF | /lg/refrigerator/er-ff/ |
 | 72 | 2026-12-18 | Samsung Refrigerator 21E | /samsung/refrigerator/21e/ |
+| 73 | 2026-12-19 | Samsung Washer 8C / 8E | /samsung/washer/8c/ |
+| 74 | 2026-12-19 | Samsung Washer AC / AE | /samsung/washer/ac/ |
