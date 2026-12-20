@@ -76,3 +76,5 @@
 | 72 | 2026-12-18 | Samsung Refrigerator 21E | /samsung/refrigerator/21e/ |
 | 73 | 2026-12-19 | Samsung Washer 8C / 8E | /samsung/washer/8c/ |
 | 74 | 2026-12-19 | Samsung Washer AC / AE | /samsung/washer/ac/ |
+| 75 | 2026-12-20 | Samsung Dishwasher PC / PE | /samsung/dishwasher/pc/ |
+| 76 | 2026-12-20 | LG Dryer dE | /lg/dryer/de/ |
