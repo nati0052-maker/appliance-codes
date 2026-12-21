@@ -78,3 +78,5 @@
 | 74 | 2026-12-19 | Samsung Washer AC / AE | /samsung/washer/ac/ |
 | 75 | 2026-12-20 | Samsung Dishwasher PC / PE | /samsung/dishwasher/pc/ |
 | 76 | 2026-12-20 | LG Dryer dE | /lg/dryer/de/ |
+| 77 | 2026-12-21 | LG Dryer Flow | /lg/dryer/flow/ |
+| 78 | 2026-12-21 | Whirlpool Dryer F1 E1 | /whirlpool/dryer/f1-e1/ |
