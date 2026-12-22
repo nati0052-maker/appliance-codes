@@ -80,3 +80,5 @@
 | 76 | 2026-12-20 | LG Dryer dE | /lg/dryer/de/ |
 | 77 | 2026-12-21 | LG Dryer Flow | /lg/dryer/flow/ |
 | 78 | 2026-12-21 | Whirlpool Dryer F1 E1 | /whirlpool/dryer/f1-e1/ |
+| 79 | 2026-12-22 | Whirlpool Washer F8 E3 | /whirlpool/washer/f8-e3/ |
+| 80 | 2026-12-22 | Bosch Washer F21 | /bosch/washer/f21/ |
