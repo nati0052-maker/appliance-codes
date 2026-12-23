@@ -82,3 +82,5 @@
 | 78 | 2026-12-21 | Whirlpool Dryer F1 E1 | /whirlpool/dryer/f1-e1/ |
 | 79 | 2026-12-22 | Whirlpool Washer F8 E3 | /whirlpool/washer/f8-e3/ |
 | 80 | 2026-12-22 | Bosch Washer F21 | /bosch/washer/f21/ |
+| 81 | 2026-12-23 | Samsung Refrigerator 5E | /samsung/refrigerator/5e/ |
+| 82 | 2026-12-23 | LG Refrigerator Er dH | /lg/refrigerator/er-dh/ |
