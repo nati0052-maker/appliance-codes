@@ -84,3 +84,5 @@
 | 80 | 2026-12-22 | Bosch Washer F21 | /bosch/washer/f21/ |
 | 81 | 2026-12-23 | Samsung Refrigerator 5E | /samsung/refrigerator/5e/ |
 | 82 | 2026-12-23 | LG Refrigerator Er dH | /lg/refrigerator/er-dh/ |
+| 83 | 2026-12-24 | Bosch Washer E17 / F17 | /bosch/washer/e17/ |
+| 84 | 2026-12-24 | Bosch Washer E16 / F16 | /bosch/washer/e16/ |
