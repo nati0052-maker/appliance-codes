@@ -86,3 +86,5 @@
 | 82 | 2026-12-23 | LG Refrigerator Er dH | /lg/refrigerator/er-dh/ |
 | 83 | 2026-12-24 | Bosch Washer E17 / F17 | /bosch/washer/e17/ |
 | 84 | 2026-12-24 | Bosch Washer E16 / F16 | /bosch/washer/e16/ |
+| 85 | 2026-12-25 | Bosch Washer E32 / F32 | /bosch/washer/e32/ |
+| 86 | 2026-12-25 | Bosch Washer E33 / F33 | /bosch/washer/e33/ |
