@@ -88,3 +88,5 @@
 | 84 | 2026-12-24 | Bosch Washer E16 / F16 | /bosch/washer/e16/ |
 | 85 | 2026-12-25 | Bosch Washer E32 / F32 | /bosch/washer/e32/ |
 | 86 | 2026-12-25 | Bosch Washer E33 / F33 | /bosch/washer/e33/ |
+| 87 | 2026-12-26 | Whirlpool Dryer F3 E2 | /whirlpool/dryer/f3-e2/ |
+| 88 | 2026-12-26 | LG Dryer tE2 | /lg/dryer/te2/ |
