@@ -90,3 +90,5 @@
 | 86 | 2026-12-25 | Bosch Washer E33 / F33 | /bosch/washer/e33/ |
 | 87 | 2026-12-26 | Whirlpool Dryer F3 E2 | /whirlpool/dryer/f3-e2/ |
 | 88 | 2026-12-26 | LG Dryer tE2 | /lg/dryer/te2/ |
+| 89 | 2026-12-27 | GE Dishwasher C2 | /ge/dishwasher/c2/ |
+| 90 | 2026-12-27 | Samsung Dishwasher 3C | /samsung/dishwasher/3c/ |
