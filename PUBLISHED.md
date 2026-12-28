@@ -92,3 +92,5 @@
 | 88 | 2026-12-26 | LG Dryer tE2 | /lg/dryer/te2/ |
 | 89 | 2026-12-27 | GE Dishwasher C2 | /ge/dishwasher/c2/ |
 | 90 | 2026-12-27 | Samsung Dishwasher 3C | /samsung/dishwasher/3c/ |
+| 91 | 2026-12-28 | Samsung Washer 9C1 / 9E1 | /samsung/washer/9c1/ |
+| 92 | 2026-12-28 | Samsung Refrigerator 39E / 39C | /samsung/refrigerator/39e/ |
