@@ -94,3 +94,5 @@
 | 90 | 2026-12-27 | Samsung Dishwasher 3C | /samsung/dishwasher/3c/ |
 | 91 | 2026-12-28 | Samsung Washer 9C1 / 9E1 | /samsung/washer/9c1/ |
 | 92 | 2026-12-28 | Samsung Refrigerator 39E / 39C | /samsung/refrigerator/39e/ |
+| 93 | 2026-12-29 | LG Refrigerator Er rF | /lg/refrigerator/er-rf/ |
+| 94 | 2026-12-29 | LG Refrigerator Er CF | /lg/refrigerator/er-cf/ |
