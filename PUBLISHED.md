@@ -98,3 +98,5 @@
 | 94 | 2026-12-29 | LG Refrigerator Er CF | /lg/refrigerator/er-cf/ |
 | 95 | 2026-12-30 | LG Dryer HS | /lg/dryer/hs/ |
 | 96 | 2026-12-30 | Whirlpool Washer F1 E1 | /whirlpool/washer/f1-e1/ |
+| 97 | 2026-12-31 | Whirlpool Washer F1 E2 | /whirlpool/washer/f1-e2/ |
+| 98 | 2026-12-31 | Bosch Dishwasher E01 | /bosch/dishwasher/e01/ |
